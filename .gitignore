@@ -1,0 +1,40 @@
+# Project docs, the spec and agent instructions are kept locally, not
+# published (README.md is the exception).
+*.md
+!README.md
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Data, checkpoints and training output
+data/
+checkpoints/
+runs/
+*.pt
+*.pth
+*.bin
+*.zst
+*.pgn
+
+# Web demo dependencies and build output
+node_modules/
+dist/
+
+# Environment
+.env
+.env.*
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
